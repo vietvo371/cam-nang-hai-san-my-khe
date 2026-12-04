@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://cam-nang-hai-san-my-khe.pages.dev/sitemap.xml
+Sitemap: https://vietvo371.github.io/cam-nang-hai-san-my-khe/sitemap.xml
